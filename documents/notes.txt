@@ -1,0 +1,4 @@
+I am learning VS Code.I am learning VS Code.
+VS Code is my development tool.
+I will become comfortable with VS Code.
+Practice makes development easier.
